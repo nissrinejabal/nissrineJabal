@@ -1,43 +1,21 @@
-<h2> Hi, I'm Nissrine Jabal <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExb2I2bzkyb252b250ZWhrbWtqcHY1M3pxcDZ5YzJvbGx3MnBwYnViNyZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/w1pwl0F67JHGFLseNk/giphy.gif" width="50"></h2>
-<img align='right' src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMDh4Y2gwcnYzeXEzaWU0ZHE4emthejViaGprZXdiemNqYmtmY2dqbSZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/5ndklThG9vUUdTmgMn/giphy.gif" width="230">
+# Nissrine Jabal — Cybersecurity (IAM · GRC · SOC)
 
-<p><em>Software and cybersecurity Engineer graduate from <a href="https://ece.fr/ ">ECE PARIS</a><img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExcmR6cGE3MGx5bTAxN2FjMnFjOWk1bGYwZjRqMG9uOGV1bGgxaTM5ZyZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/2Yj2vRSHrhZIUyVPGl/giphy.gif" width="30"></br>front-end developer at <a href="https://www.reactivux.com/">Reactivux</a><img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> 
-</em></p>
+Étudiante en MSc 2 Management de la cybersécurité à l'ECE Paris, ingénieure en Développement Digital et Systèmes d'Information (EMSI).
+À la recherche d'un stage en cybersécurité en France.
 
 [![Linkedin: nissrinejabal](https://img.shields.io/badge/-nissrinejabal-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/nissrine-jabal-b2a711192/)](https://www.linkedin.com/in/nissrine-jabal-b2a711192/)
-[![GitHub nissrinejabal](https://img.shields.io/github/followers/nissrinejabal?label=follow&style=social)](https://github.com/nissrinejabal)
 
-### <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExeTU0a3h0eWRoY3FkYXY3aWN0YzM1ZTVjNHZpdW5qdnF0bG5heWV6MCZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/LOactPJKWtNLyErSCr/giphy.gif" width="50"> A little more about me...
+## Projets phares
 
-```javascript
-const nissrine = {
-  pronouns: "she" | "her",
-  Langages : [HTML5 / CSS3 / SCSS],
-  Frameworks : [VUEJS / ReactJS / Python (bases)],
-  Bibliothèques : [JS / TypeScript],
-  Gestion de version : [Git / GitHub],
-  Design : [Bootstrap, Pack Adobe],
-  Bases de données : [SQL SERVER,MYSQL],
-  CMS : [WORDPRESS],
-  Gestion des risques (EBIOS RM),
-  hacking éthique,
-  cryptographie,
-  gestion des identités et des accès (IAM),
-  sécurité Windows/Linux,
-  réponse aux incidents (SOC),
-  sécurité Cloud 
+- [iam-meridian](https://github.com/nissrinejabal/iam-meridian) — Projet IAM — Meridian Dynamics : audit AD, SSO Keycloak, PAM OpenBao, IGA Python, détection Wazuh
+- [neersense-conformite-europe](https://github.com/nissrinejabal/neersense-conformite-europe) — Conformité européenne d'une entreprise certifiée ISO 27001 : NIS2, RGPD, CRA, eIDAS, gouvernance IA, post-quantique (étude de cas fictive)
+- [helix-pay-analyse-tav](https://github.com/nissrinejabal/helix-pay-analyse-tav) — Rapport Helix Pay — analyse Actifs, Menaces, Vulnérabilités (TAV)
 
-  Langues: {
-    Anglais: "Proficient",
-    Français: "Proficient",
-    Arabe: "Fluent",
-  },
+## Compétences
 
-};
-```
+![Keycloak](https://img.shields.io/badge/Keycloak-4D4D4D?logo=keycloak&logoColor=white) ![Active Directory](https://img.shields.io/badge/Active_Directory-0078D4?logo=microsoft&logoColor=white) ![Wazuh](https://img.shields.io/badge/Wazuh-005571?logo=wazuh&logoColor=white) ![OpenBao](https://img.shields.io/badge/OpenBao-2C3E50) ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![ISO 27001](https://img.shields.io/badge/ISO_27001-1F3A5F) ![NIS2](https://img.shields.io/badge/NIS2-003399) ![RGPD](https://img.shields.io/badge/RGPD-003399) ![EBIOS / Analyse de risques](https://img.shields.io/badge/EBIOS_%2F_Analyse_de_risques-6A1B9A) ![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?logo=vuedotjs&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
 
-<img src="https://media.giphy.com/media/4eypShqG7ddoN6BGHK/giphy.gif?cid=ecf05e47bgvaa2647dcgpz18nfrbisgw8xdsdh105v87k9xh&ep=v1_stickers_search&rid=giphy.gif&ct=s" width="60"><em><b>I love building software and exploring cybersecurity</b> — turning ideas into code while creating secure and reliable digital solutions!</em>
+## Langues
 
----
-
-Credits: [nissrine jabal](https://github.com/nissrinejabal)
+Français · Anglais · Arabe
